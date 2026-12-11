@@ -1,0 +1,52 @@
+{
+  "Greedy Heuristic": {
+    "given_P_max": null
+  },
+  "Randomized Resampling": {
+    "N": 10000,
+    "given_P_max": 0.0
+  },
+  "LP-Based Rounding": {
+    "num_trials": 50,
+    "given_P_max": 0.0
+  },
+  "Simulated Annealing": {
+    "T_0": 100.0,
+    "T_min": 0.01,
+    "alpha_c": 0.95,
+    "L": 50,
+    "N": 10000,
+    "alpha_p": 0.3,
+    "given_P_max": null
+  },
+  "Hybrid SA-Greedy": {
+    "T_0": 100.0,
+    "T_min": 0.01,
+    "alpha_c": 0.95,
+    "L": 50,
+    "N": 10000,
+    "alpha_p": 0.3,
+    "given_P_max": null
+  },
+  "Hybrid SA-Resampling": {
+    "N_init": 1000,
+    "alpha": 0.5,
+    "T_0": 100.0,
+    "T_min": 0.01,
+    "alpha_c": 0.95,
+    "L": 50,
+    "N": 10000,
+    "alpha_p": 0.3,
+    "given_P_max": 0.0
+  },
+  "Hybrid SA-LP": {
+    "num_trials_lp": 5,
+    "T_0": 50.0,
+    "T_min": 0.01,
+    "alpha_c": 0.95,
+    "L": 50,
+    "N": 10000,
+    "alpha_p": 0.3,
+    "given_P_max": null
+  }
+}

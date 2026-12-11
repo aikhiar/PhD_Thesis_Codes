@@ -1,0 +1,45 @@
+{
+  "problem": "chapter6",
+  "note": "The surrogates deployed for the runs of the thesis (Chapter 6), as reported in the chapter: XGBoost for the mean relative tardiness and for the peak load. The packages below are the versions under which these files were checked: with them, the study reproduces bit for bit the runs of the engine of the thesis on these models.",
+  "feature_names": [
+    "det_tardiness",
+    "det_peak_load",
+    "n_vehicles",
+    "n_chargers",
+    "total_charging_time",
+    "mean_charging_time",
+    "charging_time_std",
+    "mean_estimated_energy",
+    "mean_preemptions",
+    "max_preemptions_used",
+    "preemptions_std",
+    "mean_session_length",
+    "max_session_length",
+    "mean_gap_length",
+    "charger_load_std",
+    "charger_load_max",
+    "energy_heterogeneity",
+    "arrival_heterogeneity",
+    "charger_power_heterogeneity"
+  ],
+  "environment": {
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "xgboost": "3.1.1"
+    }
+  },
+  "objectives": {
+    "Mean relative tardiness": {
+      "file": "mean_relative_tardiness.joblib",
+      "deployed_model": "xgboost",
+      "md5": "dd3ceccd4a2fff7d98913d568a09f988"
+    },
+    "Peak load (kW)": {
+      "file": "peak_load__kw.joblib",
+      "deployed_model": "xgboost",
+      "md5": "2cc3ed3294f447a1c60fcc9e372a443c"
+    }
+  }
+}

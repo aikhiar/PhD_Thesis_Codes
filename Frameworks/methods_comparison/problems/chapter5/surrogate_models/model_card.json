@@ -1,0 +1,47 @@
+{
+  "problem": "chapter5",
+  "note": "The surrogates deployed for the runs of the thesis (Chapter 5), as reported in the chapter: XGBoost for the peak load, the Gaussian process for the total tardiness. The packages below are the versions under which these files were checked: with them, the study reproduces bit for bit the runs of the engine of the thesis on these models.",
+  "feature_names": [
+    "det_peak_load",
+    "det_tardiness",
+    "det_undelivered",
+    "n_vehicles",
+    "n_chargers",
+    "P_max",
+    "total_delivered_energy",
+    "mean_delivered_fraction",
+    "delivered_fraction_std",
+    "mean_preemptions",
+    "max_preemptions_used",
+    "preemptions_std",
+    "mean_session_length",
+    "max_session_length",
+    "mean_gap_length",
+    "charger_load_std",
+    "charger_load_max",
+    "horizon_utilisation",
+    "energy_heterogeneity",
+    "arrival_heterogeneity",
+    "charger_power_heterogeneity"
+  ],
+  "environment": {
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "xgboost": "3.1.1"
+    }
+  },
+  "objectives": {
+    "Peak load (kW)": {
+      "file": "peak_load__kw.joblib",
+      "deployed_model": "xgboost",
+      "md5": "63f0acb2db3e4c5de31526fefdd9def1"
+    },
+    "Total tardiness (h)": {
+      "file": "total_tardiness__h.joblib",
+      "deployed_model": "gaussian_process",
+      "md5": "ca12e3a33afb03608132dfd953c8c2a2"
+    }
+  }
+}

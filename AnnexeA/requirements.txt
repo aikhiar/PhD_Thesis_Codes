@@ -1,0 +1,13 @@
+# Appendix A (ppmsp.py, experiment.py, report.py). Python 3.10 or later; versions on which the
+# scripts were run (Windows 11).  Install:  python -m pip install -r requirements.txt
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.9
+numba==0.61.2
+pulp==3.2.1
+# gurobipy: needed by experiment.py (Gurobi MILP and the LP relaxation of LPR and HSL, through
+# PuLP), with a licence. It is NOT pinned here: install the gurobipy of the same version as the
+# Gurobi installation, for instance
+#     python -m pip install gurobipy==13.0.2
+# report.py needs numpy, pandas, scipy and matplotlib only.

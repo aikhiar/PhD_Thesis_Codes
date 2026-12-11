@@ -1,0 +1,15 @@
+# outputs of experiment.py and report.py (thesis_results/ is tracked)
+/results/
+/report/
+
+# Python caches (numba writes its cache next to the sources)
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+
+# editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

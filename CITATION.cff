@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis it accompanies."
+title: "Electric Vehicle Charging Scheduling Under Uncertainty: code of the thesis"
+type: software
+authors:
+  - family-names: Khiar
+    given-names: Aimen
+repository-code: "https://github.com/aikhiar/PhD_Thesis_Codes"
+license: MIT
+preferred-citation:
+  type: thesis
+  thesis-type: "PhD thesis"
+  title: "Electric Vehicle Charging Scheduling Under Uncertainty: Stochastic Multi-Objective Models and Metaheuristic Solution Methods"
+  authors:
+    - family-names: Khiar
+      given-names: Aimen
+  institution:
+    name: "University of Haute-Alsace"
+  year: 2026

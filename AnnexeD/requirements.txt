@@ -1,0 +1,8 @@
+# Appendix D, residue-graph algorithm against Gurobi (dp_vs_gurobi.py).
+# Versions on which the script was run (Python 3.10, Windows 11).
+# Install:  python -m pip install -r requirements.txt
+numpy==2.2.6
+# gurobipy: needed, with a licence. It is NOT pinned here: install the gurobipy of the
+# same version as the Gurobi installation and its licence, e.g.
+#     python -m pip install gurobipy==12.0.3      (for Gurobi 12.0.3)
+# (tested with gurobipy 13.0.2)
